@@ -8,6 +8,7 @@ Ce dépôt rassemble des traces GPX destinées au gravel.
 
 - [Arzon – Penvins](arzon/arzon_penvins.gpx)
 - [Boucle Arzon 1](arzon/boucle_arzon_1.gpx)
+- [Boucle Arzon 2](arzon/boucle_arzon_2.gpx)
 - [Boucle Arzon 3](arzon/boucle_arzon_3.gpx)
 - [Boucle Arzon 4](arzon/boucle_arzon_4.gpx)
 - [Boucle Arzon 5](arzon/boucle_arzon_5.gpx)
