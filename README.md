@@ -6,18 +6,18 @@ Ce dépôt rassemble des traces GPX destinées au gravel.
 
 ### Arzon
 
-- [Arzon – Penvins](arzon/arzon_penvins/route.gpx)
-- [Boucle Arzon 1](arzon/boucle_arzon_1/route.gpx)
-- [Boucle Arzon 3](arzon/boucle_arzon_3/route.gpx)
-- [Boucle Arzon 4](arzon/boucle_arzon_4/route.gpx)
-- [Boucle Arzon 5](arzon/boucle_arzon_5/route.gpx)
-- [Le tour du Golfe](arzon/le_tour_du_golfe/route.gpx)
+- [Arzon – Penvins](arzon/arzon_penvins.gpx)
+- [Boucle Arzon 1](arzon/boucle_arzon_1.gpx)
+- [Boucle Arzon 3](arzon/boucle_arzon_3.gpx)
+- [Boucle Arzon 4](arzon/boucle_arzon_4.gpx)
+- [Boucle Arzon 5](arzon/boucle_arzon_5.gpx)
+- [Le tour du Golfe](arzon/le_tour_du_golfe.gpx)
 
 ### La Garenne-Colombes
 
-- [Boucle le long de la Seine](la_garenne/boucle_le_long_de_la_seine/route.gpx)
-- [Boucle dans le Sud de Paris](la_garenne/boucle_sud_de_paris/route.gpx)
-- [Boucle Nord - 108 km](la_garenne/boucle_vexin_108km/route.gpx)
+- [Boucle le long de la Seine](la_garenne/boucle_le_long_de_la_seine.gpx)
+- [Boucle dans le Sud de Paris](la_garenne/boucle_sud_de_paris.gpx)
+- [Boucle Nord - 108 km](la_garenne/boucle_vexin_108km.gpx)
 
 ## Utilisation
 
